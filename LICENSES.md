@@ -7,3 +7,5 @@ This repository contains keyboard sound recordings sourced from the Mechvibes co
 - **Synthesized packs** (`bubble-pop`, `calm-drops`, `deep-thock`, `membrane-laptop`, `retro-beep`, `stealth-quiet`, `typewriter`): generated for this project; no third-party audio.
 
 The C# application source in `src/` is original work for this project. No rights to the third-party recordings are granted by this repository. If you are a rights holder and want a pack removed, open an issue.
+
+The repository is public at the owner's request; publication does not grant redistribution rights for the third-party audio.

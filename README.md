@@ -48,4 +48,4 @@ The exe is written to `build\KeyClickPro.exe`. To rebuild with different packs, 
 
 ## Notes on sound-pack licenses
 
-This repository is **private** on purpose. Several community packs came from the Mechvibes library with "personal use only" terms — do not make the repo public or redistribute those packs without the rights holders' permission. See [LICENSES.md](LICENSES.md) for details.
+Several community packs came from the Mechvibes library with "personal use only" terms — do not redistribute those recordings further without the rights holders' permission. See [LICENSES.md](LICENSES.md) for details.
