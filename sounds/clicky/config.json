@@ -1,0 +1,51 @@
+{
+    "name":  "clicky",
+    "keys":  {
+                 "generic":  {
+                                 "press":  [
+                                               "generic_down0.wav",
+                                               "generic_down1.wav",
+                                               "generic_down2.wav"
+                                           ],
+                                 "release":  [
+                                                 "generic_up.wav"
+                                             ]
+                             },
+                 "space":  {
+                               "press":  [
+                                             "space_down0.wav",
+                                             "space_down1.wav"
+                                         ],
+                               "release":  [
+                                               "space_up.wav"
+                                           ]
+                           },
+                 "enter":  {
+                               "press":  [
+                                             "enter_down0.wav",
+                                             "enter_down1.wav"
+                                         ],
+                               "release":  [
+                                               "enter_up.wav"
+                                           ]
+                           },
+                 "backspace":  {
+                                   "press":  [
+                                                 "backspace_down0.wav",
+                                                 "backspace_down1.wav"
+                                             ],
+                                   "release":  [
+                                                   "backspace_up.wav"
+                                               ]
+                               },
+                 "modifier":  {
+                                  "press":  [
+                                                "modifier_down0.wav",
+                                                "modifier_down1.wav"
+                                            ],
+                                  "release":  [
+                                                  "modifier_up.wav"
+                                              ]
+                              }
+             }
+}
