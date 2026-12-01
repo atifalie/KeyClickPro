@@ -1,0 +1,13 @@
+# build output
+build/
+*.exe
+*.resources
+*.pdb
+*.obj
+
+# editor / OS files
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
